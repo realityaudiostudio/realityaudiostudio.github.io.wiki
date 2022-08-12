@@ -1,5 +1,6 @@
 Welcome to the Mix ME wiki!
 Here we can handle any of your doubts regarding our mobile app
 ### About This App
-We introduced this app as a web app. Because we are considering your Mobile phone space, installing an app can cause storage issues. 
-Also, this app is entirely mobile-friendly. So opening in desktop may cause problems.
+Mix Me is a music streaming platform (web app) completley developed by Reality Audio Studio web development team for streaming pieces of music from Reality Audio Studio. You can listen to and download the original soundtracks from Mix Me itself.
+
+
