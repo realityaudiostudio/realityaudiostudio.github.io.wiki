@@ -1,0 +1,2 @@
+### **Home Page**
+Made using the simple interface. In home screen, we have horizontal scrolling sections with variant menus. You can browse the latest, instrumentals, Composer Choice and even Podcasts. Also, we arranged a feedback form at the bottom of this page for sharing the user experience and overall rating of the app. We always try to add new content as soon as possible.
